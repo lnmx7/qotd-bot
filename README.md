@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/qotd-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/qotd_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Daily Question` `Threads` `Engagement` `Scheduler` `Community`
 
 ## 🚀 Setup
