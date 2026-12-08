@@ -2,7 +2,7 @@
 
 > A Discord bot that posts a discussion question every day at the time you choose, in the channel you pick, and opens a thread under it for members' answers. It ships with 40 ready questions and never repeats one until all of them have been used, and you can add your own from inside Discord. Set it up with /qotd setup and post one instantly with /qotd now. Data is saved in data.json and survives restarts.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/qotd-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/qotd_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/qotd-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/qotd_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد ينشر كل يوم بالوقت اللي تحدده سؤال نقاش في روم تختاره، ويفتح تحته ثريد لإجابات الأعضاء. فيه 40 سؤال جاهز لا يتكرر منها سؤال قبل ما تنتهي كلها، وتقدر تضيف أسئلتك من داخل ديسكورد. تضبطه بأمر /qotd setup، وتنشر سؤال فوراً بأمر /qotd now. البيانات في data.json وتكمل بعد إعادة التشغيل.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/qotd-bot/releases)
